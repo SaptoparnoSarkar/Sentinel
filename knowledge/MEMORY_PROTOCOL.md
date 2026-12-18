@@ -3,7 +3,7 @@
 ## Purpose
 
 The knowledge directory serves as the persistent,
-shared memory of the ProductivityOS project.
+shared memory of the Sentinel project.
 
 Its purpose is to preserve engineering knowledge,
 historical decisions, project context and development
