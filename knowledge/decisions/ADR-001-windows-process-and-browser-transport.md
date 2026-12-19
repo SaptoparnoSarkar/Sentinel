@@ -1,16 +1,16 @@
 ---
 title: ADR-001 Windows process and browser transport
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-19
 type: decision
-status: proposed
+status: accepted
 tags: [windows, tauri, ipc]
 related: [../architecture/phase-0-proposal.md]
 ---
 
 # ADR-001 Windows process and browser transport
 
-**Status** — Proposed. Implementation awaits approval.
+**Status** — Accepted on 2026-12-19. Phase 1 console implemented; Tauri and browser transport remain later milestones.
 
 **Context** — Foreground and idle observation need the interactive session. Closing the dashboard must leave the tracker running. Chrome activity needs a restricted native boundary.
 

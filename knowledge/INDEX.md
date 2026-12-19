@@ -21,6 +21,8 @@ The [Project Memory Protocol](MEMORY_PROTOCOL.md) describes how to maintain this
 
 ## Session logs
 
+- [2026-12-19 — Phase 1 implementation](sessions/2026-12-19-phase-1-implementation.md)
+
 - [2026-12-18 — Phase 0 proposal](sessions/2026-12-18-phase-0-proposal.md)
 
 - [2026-12-17 — Knowledge folder setup](sessions/2026-12-17-knowledge-setup.md)
