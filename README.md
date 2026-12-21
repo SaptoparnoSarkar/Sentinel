@@ -14,5 +14,5 @@ cargo run --locked -p sentinel-tracker -- track
 cargo run --locked -p sentinel-tracker -- timeline
 ```
 
-The tracker starts only when requested. Ctrl+C stops it. Activity is stored locally under LocalAppData\Sentinel\activity.db. The default input-idle threshold is five minutes. The timeline accepts optional UTC Unix-millisecond start and end arguments.
+The tracker starts only when requested. Ctrl+C stops it. Activity is stored locally under LocalAppData\Sentinel\activity.db. The default input-idle threshold is five minutes. The timeline shows the past 24 hours by default and accepts optional UTC Unix-millisecond start and end arguments.
 
